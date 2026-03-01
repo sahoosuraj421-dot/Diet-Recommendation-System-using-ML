@@ -3,12 +3,6 @@
 An end-to-end **Machine Learning Diet Recommendation System** that predicts a personalized diet plan based on user health metrics.  
 The project uses an **XGBoost Classifier** and is deployed as an interactive **Streamlit web application**.
 
----
-
-## Live Application
-
-🔗 **Streamlit Deployment**  
-https://diet-recommendations-appsg.streamlit.app/
 
 ---
 
